@@ -11,7 +11,8 @@ Los Angeles   (FIPS = '06037')       2,012,741 properties
 Orange        (FIPS = '06059')         745,800 properties
 Ventura       (FIPS = '06111')         223,744 properties
 
-No documentation exists the completeness of this data with regard to Zillow's residential property in these counties
+No documentation exists as to the completeness of this data with regard to Zillow's residential property inventory in these counties nor for the total number of assessed properties recognized by the counties.
+
 column [0], parcelID
 
 Please add set of rules we want to follow
