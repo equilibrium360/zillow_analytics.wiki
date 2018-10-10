@@ -5,7 +5,7 @@ https://www.kaggle.com/c/zillow-prize-1/kernels
 
 **Description of Dataset:**  
 
-Properties_2017.csv is a 2,982,285 row dataset of residential properties in 3 California Counties:
+Properties_2017.csv is a 2,985,217 row dataset of residential properties in 3 California Counties:
 
 Los Angeles   (FIPS = '06037')       2,012,741 properties
 Orange        (FIPS = '06059')         745,800 properties
