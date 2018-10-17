@@ -15,7 +15,10 @@ No documentation exists as to the completeness of this data with regard to Zillo
 
 column [0], parcelid is primary key (unique)
 
-
 Please add set of rules we want to follow
 1) Camel case
 2) DF indicates dataframe
+
+State's plots are using:
+plt.figure(figsize = (25,12))
+zw2color = (['#5477bb','#87bc43']) #zillow branding color pallette
